@@ -35,9 +35,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: getMetadataBase(),
-  title: "LumensPay - Borderless P2P Lending & Remittance",
+  title: "LumensPay - Your remittances are your credit",
   description:
-    "Global peer-to-peer lending and instant remittances powered by blockchain technology. Send money and grow your wealth across borders.",
+    "LumensPay turns the money you send home into a Lumen Score and fair loans on Stellar. Borrow without predatory fees, or earn transparent yield in Lumen Pools.",
 };
 
 export default async function RootLayout({
