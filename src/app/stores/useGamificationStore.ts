@@ -322,7 +322,7 @@ export const useGamificationStore = create<GamificationStore>()(
         },
       }),
       {
-        name: "remitlend-gamification",
+        name: "lumenspay-gamification",
       },
     ),
     { name: "GamificationStore" },

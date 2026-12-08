@@ -1,6 +1,6 @@
-# RemitLend Frontend
+# LumensPay Frontend
 
-Next.js web application for the RemitLend platform, providing user interfaces for borrowers and lenders to interact with the decentralized lending protocol.
+Next.js web application for the LumensPay platform, providing user interfaces for borrowers and lenders to interact with the decentralized lending protocol.
 
 ## Overview
 
@@ -120,7 +120,7 @@ frontend/
 - [x] **Multi-Language Support**: Full internationalization and localization using `next-intl` (English ready)
 - [x] **Dark Mode Toggle**: Fluid theme switching between light, dark, and system default appearances
 - [x] **Wallet Balance Display**: Dynamic fetching of account balances (XLM and tokens) via Stellar Horizon API
-- [x] **Gamification System**: Borrower achievements, dynamic level-ups, and XP rewards (RemitLend Kingdom)
+- [x] **Gamification System**: Borrower achievements, dynamic level-ups, and XP rewards (LumensPay Kingdom)
 
 ### Future Roadmap (Planned)
 
@@ -173,7 +173,7 @@ The project uses **Tailwind CSS 4** for styling with a fully implemented custom 
 
 ```tsx
 <div className="flex items-center justify-center min-h-screen bg-background text-foreground transition-colors duration-200">
-  <h1 className="text-4xl font-bold text-foreground">Welcome to RemitLend</h1>
+  <h1 className="text-4xl font-bold text-foreground">Welcome to LumensPay</h1>
 </div>
 ```
 
@@ -321,10 +321,10 @@ Next.js 16 App Router using file-based routing with localization wrapper via `ne
 
 ```tsx
 export const metadata = {
-  title: "RemitLend - Credit from Remittances",
+  title: "LumensPay - Credit from Remittances",
   description: "Turn your remittance history into credit history",
   openGraph: {
-    title: "RemitLend",
+    title: "LumensPay",
     description: "Decentralized lending for migrant workers",
     images: ["/og-image.png"],
   },
@@ -404,10 +404,10 @@ runs as a non-root user, and includes a health check.
 
 ```bash
 # Build the production image
-docker build -t remitlend-frontend .
+docker build -t lumenspay-frontend .
 
 # Run the container
-docker run -p 3000:3000 remitlend-frontend
+docker run -p 3000:3000 lumenspay-frontend
 
 # Verify the health check
 docker inspect --format='{{.State.Health.Status}}' <container-id>
@@ -419,13 +419,13 @@ Copy `.env.example` to `.env.local` and fill values appropriate for your environ
 
 ```env
 # ------------------------------------------------------------------------------
-# REMITLEND FRONTEND - ENVIRONMENT VARIABLES TEMPLATE
+# LUMENSPAY FRONTEND - ENVIRONMENT VARIABLES TEMPLATE
 # Copy this file to '.env.local' or '.env' for local development.
 # Fill in values as appropriate for your local or production environment.
 # ------------------------------------------------------------------------------
 
 # ── API & Deployment Config ──────────────────────────────────────────────────
-# Purpose: The base URL of the RemitLend Express Backend API.
+# Purpose: The base URL of the LumensPay Express Backend API.
 # Example: http://localhost:3001
 NEXT_PUBLIC_API_URL=http://localhost:3001
 

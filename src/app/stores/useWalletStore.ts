@@ -147,7 +147,7 @@ export const useWalletStore = create<WalletStore>()(
           set({ networkMismatch }, false, "wallet/setNetworkMismatch"),
       }),
       {
-        name: "remitlend-wallet",
+        name: "lumenspay-wallet",
         storage: createJSONStorage(() => localStorage),
         partialize: (state) => ({
           status: state.status,

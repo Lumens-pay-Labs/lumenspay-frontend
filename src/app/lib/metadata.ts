@@ -8,7 +8,7 @@ type PageMetadataInput = {
 };
 
 const DEFAULT_SITE_URL = "http://localhost:3000";
-const SITE_NAME = "RemitLend";
+const SITE_NAME = "LumensPay";
 const OG_IMAGE_PATH = "/og-image.png";
 
 function getSiteUrl() {

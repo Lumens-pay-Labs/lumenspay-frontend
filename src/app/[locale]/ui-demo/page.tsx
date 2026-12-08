@@ -31,7 +31,7 @@ export default function UIDemoPage() {
             UI Component Library
           </h1>
           <p className="text-lg text-gray-500 dark:text-zinc-400">
-            A boutique collection of reusable atomic components for RemitLend.
+            A boutique collection of reusable atomic components for LumensPay.
           </p>
         </section>
 

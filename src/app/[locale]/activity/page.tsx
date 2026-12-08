@@ -129,7 +129,7 @@ export default function ActivityPage() {
         ? `https://stellar.expert/explorer/public/tx/${item.txHash}`
         : "",
     }));
-    await downloadCsvAsync(`remitlend-activity-${today}.csv`, rows, [
+    await downloadCsvAsync(`lumenspay-activity-${today}.csv`, rows, [
       { key: "date", label: t("csv.date") },
       { key: "type", label: t("csv.type") },
       { key: "amount", label: t("csv.amount") },

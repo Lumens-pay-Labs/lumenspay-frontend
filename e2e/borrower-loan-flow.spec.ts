@@ -36,7 +36,7 @@ test.describe("Borrower Loan Request Flow", () => {
     };
 
     await page.addInitScript((state: any) => {
-      window.localStorage.setItem("remitlend-wallet", JSON.stringify(state));
+      window.localStorage.setItem("lumenspay-wallet", JSON.stringify(state));
     }, walletState);
 
     // Mock User Profile
@@ -95,7 +95,7 @@ test.describe("Borrower Loan Request Flow", () => {
 
     // Verify wallet is connected via mocked localStorage
     const walletPersist = await page.evaluate(() =>
-      window.localStorage.getItem("remitlend-wallet"),
+      window.localStorage.getItem("lumenspay-wallet"),
     );
     const parsed = JSON.parse(walletPersist || "{}");
 
@@ -353,7 +353,7 @@ test.describe("Borrower Loan Request Flow", () => {
     };
 
     await page.evaluate((state: any) => {
-      window.localStorage.setItem("remitlend-wallet", JSON.stringify(state));
+      window.localStorage.setItem("lumenspay-wallet", JSON.stringify(state));
     }, updatedWalletState);
 
     // Submit repayment

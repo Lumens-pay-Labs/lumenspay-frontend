@@ -398,7 +398,7 @@ function TransactionHistoryCard({
         stellarExplorerLink: `${explorerBase}/tx/${p.transaction_hash}`,
       };
     });
-    await downloadCsvAsync(`remitlend-wallet-${today}.csv`, rows, [
+    await downloadCsvAsync(`lumenspay-wallet-${today}.csv`, rows, [
       { key: "date", label: tWallet("csv.date") },
       { key: "type", label: tWallet("csv.type") },
       { key: "amount", label: tWallet("csv.amount") },

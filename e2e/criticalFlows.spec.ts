@@ -22,7 +22,7 @@ test.beforeEach(async ({ page }: { page: Page }) => {
   };
 
   await page.addInitScript((state: any) => {
-    window.localStorage.setItem("remitlend-wallet", JSON.stringify(state));
+    window.localStorage.setItem("lumenspay-wallet", JSON.stringify(state));
   }, walletState);
 
   // Mock User Profile
@@ -278,7 +278,7 @@ test("Account: Settings update → logout → redirect to login", async ({ page 
   await expect(page).toHaveURL(/.*\/en$/);
 
   // Verify localStorage cleared
-  const walletPersist = await page.evaluate(() => window.localStorage.getItem("remitlend-wallet"));
+  const walletPersist = await page.evaluate(() => window.localStorage.getItem("lumenspay-wallet"));
   const parsed = JSON.parse(walletPersist || "{}");
   expect(parsed.state?.status).toBe("disconnected");
 });
